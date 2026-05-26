@@ -1,0 +1,142 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar{
+    background-color: #002b7f;
+    padding: 12px 0;
+}
+
+.navbar-brand,
+.nav-link{
+    color: white !important;
+    font-weight: bold;
+}
+
+.nav-link:hover{
+    color: #f4c300 !important;
+}
+
+/* Hero Section */
+#hero{
+    background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?q=80&w=1474&auto=format&fit=crop');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 90vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    color: white;
+}
+
+#hero h1{
+    font-size: 4rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+#hero p{
+    font-size: 1.3rem;
+    margin-top: 15px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Buttons */
+.btn-pal{
+    background-color: #f4c300;
+    color: #002b7f;
+    font-weight: bold;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-pal:hover{
+    background-color: #ffdd33;
+    transform: scale(1.05);
+}
+
+/* Cards */
+.card{
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card-img-top{
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body{
+    padding: 25px;
+}
+
+.card-title{
+    color: #002b7f;
+    font-weight: bold;
+}
+
+/* Section Title */
+.section-title{
+    color: #002b7f;
+    font-weight: bold;
+    font-size: 2.3rem;
+}
+
+/* Footer */
+footer{
+    background-color: #002b7f;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Responsive */
+@media (max-width: 768px){
+
+    #hero{
+        height: 75vh;
+        padding: 20px;
+    }
+
+    #hero h1{
+        font-size: 2.5rem;
+    }
+
+    #hero p{
+        font-size: 1rem;
+    }
+
+    .navbar-nav{
+        text-align: center;
+        padding-top: 10px;
+    }
+
+    .card-img-top{
+        height: 220px;
+    }
+
+    .section-title{
+        font-size: 1.8rem;
+    }
+}
